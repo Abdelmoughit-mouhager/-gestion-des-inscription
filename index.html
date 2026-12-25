@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion des événements</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/60652d8b9b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav>
+  <span class="logo">EventPro</span>
+  <ul>
+    <li>Accueil</li>
+    <li>Événements</li>
+    <li>Contact</li>
+  </ul>
+</nav>
+<div class="hero">
+    <div id="hero-text">
+          <p id="id0">Ktachef les événements dyalna w tsajel f l'activité li bghiti.</p>
+
+    </div>
+</div>
+<main>
+
+<div id="container1">
+<section id="id1">
+      <h2>Les événements dyal lyoum</h2>
+      <div id="evenements">
+        <div class="evenement">Festival du film <i class="fa-solid fa-film fa-lg" style="color: rgb(255, 212, 59);"></i></div>
+        <div class="evenement">Tournoi de jeux <i class="fa-solid fa-chess-pawn fa-lg" style="color: rgb(255, 212, 59);"></i></div>
+        <div class="evenement">Performance live <i class="fa-solid fa-music fa-2xl" style="color: rgb(255, 212, 59);"></i></div>
+      </div>
+    </section>
+    <section id="id2">
+      <h2>inscriptons ou table</h2>
+    <p>Total des inscrits: <span id="nombre">0</span></p>
+    </section>
+</div>
+    
+<div id="container2">
+    <section id="id3">
+      <h2>Inscription</h2>
+      <form id="form-inscription">
+        <label for="prenom">Smiya</label>
+        <input type="text" id="prenom" required>
+        <label for="nom">Lkniya</label>
+        <input type="text" id="nom" required>
+        <label for="age">Age</label>
+        <input type="number" id="age" min="1" max="120" required>
+        <label for="activite">Activité</label>
+        <select id="activite" required>
+          <option value="">Khtar activité</option>
+          <option>Festival du film</option>
+          <option>Tournoi de jeux</option>
+          <option>Performance live</option>
+        </select>
+        <button id="btn-inscription" type="submit" >S'inscrire</button>
+      </form>
+    </section>
+    <section id="id4">
+      <h2>Recherche</h2>
+      <input type="text" id="recherche-input" placeholder="Chercher par smiya ou lkniya">
+      <button type="button" id="btn-recherche">Qelleb</button>
+ 
+    </section>
+    </div>
+    <section id="liste">
+      <h2>li tsajlo</h2>
+      <table >
+        <thead>
+          <tr>
+            <th>Id</th>
+            <th>Smiya</th>
+            <th>Lkniya</th>
+            <th>Age</th>
+            <th>Activité</th>
+            <th id="action-th">Action</th>
+          </tr>
+        </thead>
+        <tbody id="tbody-inscrits">
+        </tbody>
+      </table>
+    </section>
+    
+</main>
+
+  <script src="script.js"></script>
+</body>
+</html>
