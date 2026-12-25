@@ -151,3 +151,14 @@ th {
   text-align: center;
   justify-content: space-around;
 }
+@media screen and (max-width: 752px) {
+  #evenements {
+  display: flex;
+    flex-direction: column;
+}
+#container1 {
+  display: flex;
+  flex-direction: column;
+  
+}
+}
